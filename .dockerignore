@@ -1,0 +1,7 @@
+.git
+.data
+.env
+bot/.env
+tests
+**/__pycache__
+**/.DS_Store
